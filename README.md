@@ -6,7 +6,7 @@ För VVS- och EL-projektörer, projektledare, förvaltare, chefer och beställar
 
 ## Prova kursutkastet med din AI
 
-Ge språkmodellen den direkta länken till [COURSE.md](https://raw.githubusercontent.com/davidsenseit/fastighetsautomation-kurs/main/COURSE.md) och be den följa kursmaterialets handledarinstruktioner och börja med K01. Om modellen inte kan läsa länkar, bifoga filen. Kursen kan genomföras med vanlig text och kräver ingen speciell skill, modell eller permanent minnesfunktion.
+Ge språkmodellen den direkta länken till [COURSE.md](https://raw.githubusercontent.com/0x2A-AKLLO/fastighetsautomation-kurs/main/COURSE.md) och be den följa kursmaterialets handledarinstruktioner och börja med K01. Om modellen inte kan läsa länkar, bifoga filen. Kursen kan genomföras med vanlig text och kräver ingen speciell skill, modell eller permanent minnesfunktion.
 
 - [Kursmaterial](COURSE.md)
 - [Pedagogiskt ramverk](pedagogy/FRAMEWORK.md)
@@ -16,6 +16,6 @@ Ge språkmodellen den direkta länken till [COURSE.md](https://raw.githubusercon
 - [Plattformsprofil](quality/platform-capabilities.md)
 - [Ansvarsfriskrivning](DISCLAIMER.md)
 
-Kursen är vägledande, ersätter inte sakkunnig bedömning och ger ingen yrkesbehörighet. Materialet och AI-svar kan vara felaktiga; verifiera uppgifter före beslut. Huvudplattform: [Fastighetsautomation](https://github.com/davidsenseit/fastighetsautomation).
+Kursen är vägledande, ersätter inte sakkunnig bedömning och ger ingen yrkesbehörighet. Materialet och AI-svar kan vara felaktiga; verifiera uppgifter före beslut. Huvudplattform: [Fastighetsautomation](https://github.com/0x2A-AKLLO/fastighetsautomation).
 
 Metodik: discovery-learning 0.2.0. Återanvändningslicens för kursmaterialet ska fastställas före verifierad lansering.
